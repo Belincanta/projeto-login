@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" /> <!--css do google para ícones-->
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="stylesheet" href="estilos/media-query.css">
 
@@ -22,7 +23,31 @@
 
             <p>Seja bem vindo(a) novamente! Faça login para acessar sua conta e fazer as configurações no seu ambiente.</p>
             
-            <form action="login.php" method="post"></form>
+            <form action="login.php" method="post" autocomplete="on">
+
+                <div class="campo">
+                    <span class="material-symbols-outlined">person</span>
+                    <input type="email" name="login" id="ilogin" required autocomplete="email" maxlength="30" placeholder=" seu e-mail">
+                    <label for="ilogin">Login</label>
+                    <!--nesta div possui um formulário do tipo e-mail, com ícone do google-->
+                    <!--formulário que é obrigatório, autocomplete, número máximo de algarismos e uma sugestão do preenchimento-->
+                </div>
+
+                <div class="campo">
+                    <span class="material-symbols-outlined">vpn_key</span>
+                    <input type="password" name="senha" id="isenha" required autocomplete="current-password" placeholder=" sua senha">
+                    <label for="isenha">Senha</label>
+                    <!--nesta div possui um formulário do tipo senha, com ícone do google-->
+                    <!--formulário que é obrigatório, autocomplete, e uma sugestão do preenchimento-->
+                </div>
+
+                <div>
+                    <input type="submit" value="Entrar">
+                    <a href="esqueci.html">Esqueci a senha</a> <span class="material-symbols-outlined">mail</span>
+                    <!--nesta div possui um formulário do tipo 'enviar', com ícone do google-->
+                </div>
+
+            </form>
         </div>
 
        </section>
