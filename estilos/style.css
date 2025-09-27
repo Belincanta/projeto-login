@@ -34,7 +34,7 @@ section {
     overflow: hidden;
     
     background-color: white;
-    width: 200px;
+    width: 250px;
     height: 500px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.589);
@@ -66,4 +66,52 @@ div#formulario > h1 {
 div#formulario > p {
     font-size: 0.7em;
     text-align: justify;
+}
+
+div.campo { 
+    display: block;
+    margin: 5px 0px;    
+    width: 100%;
+    height: 40px;    
+    background-color: #a262cc;
+    border-radius: 5px;
+}
+
+div.campo > label { /*nomes dos formulários*/
+    display: none;
+}
+
+div > input[type=submit]{ /*botão de enviar*/
+    display: block;
+    width: 100%;
+    height: 25px;
+    background-color: #377976;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+}
+
+div > input[type=submit]:hover {
+    background-color: #132928;
+}
+
+div > a {
+    display: block;
+    width: 100%;
+    height: 30px;
+    background-color: #377976;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;        
+}
+
+
+div > a:hover {
+    background-color: #132928;
 }
