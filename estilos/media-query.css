@@ -20,6 +20,7 @@
     
     section {
         width: 80vw;
+        height: 310px;
     }
 
     div#imagem {
@@ -50,6 +51,7 @@
     
     section {
         width: 950px;
+        height: 320px;
     }
 
     div#imagem {
